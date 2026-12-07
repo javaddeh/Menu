@@ -15,4 +15,10 @@ public class FoodService
         var foods = await _appDbContext.Food.ToListAsync();
         return foods;
     }
+    public async Task<int> AddAsync(Food food)
+    {
+        _appDbContext.Add(food);
+        var result = await _appDbContext.SaveChangesAsync();
+        return result;
+    }
 }

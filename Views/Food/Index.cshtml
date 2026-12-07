@@ -10,3 +10,11 @@
         <tr><td>@food.FoodId</td><td>@food.Name</td><td>@food.Recipe</td></tr>
     }
 </table>
+<hr />
+<p>you can add a new food here:</p>
+<form asp-controller="Food" asp-action="Add">
+    <div><label for="name">Name:</label><input type="text" name="name" id="name"/><span></span></div>
+    <div><label for="recipe">Recipe:</label><textarea name="recipe" id="recipe"></textarea><span></span></div>
+    <div><input type="submit" value="Add"/><span></span></div>
+
+</form>
