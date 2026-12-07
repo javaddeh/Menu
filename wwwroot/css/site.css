@@ -36,3 +36,11 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+table, th, td {
+  border: purple 1px solid;
+  border-collapse: collapse;
+}
+th, td{
+  padding: 0.3em;
+  text-align: center;
+}
