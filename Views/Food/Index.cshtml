@@ -1,0 +1,12 @@
+@model List<Food>
+@{
+    ViewData["Title"] = "All Food";
+}
+<p>Here is a list of food:</p>
+<table>
+    <tr><th>FoodId</th><th>Name</th><th>Recipe</th></tr>
+    @foreach(var food in Model)
+    {
+        <tr><td>@food.FoodId</td><td>@food.Name</td><td>@food.Recipe</td></tr>
+    }
+</table>
